@@ -158,14 +158,49 @@
 <p>Explore two colorful worlds with special mines, clever logic puzzles and helpful boosters. All levels are free, with no ads and optional in-app purchases. iOS and Android now offer 135 levels: 75 in Upside Down, including the 15 new Misty Isles levels with the new Mist Mine, and 60 in Underwater World.</p></section>
 <!-- lmg-2026-gallery:start -->
 <section id="lmg-2026-gallery" aria-labelledby="lmg-2026-title" style="max-width:1100px;margin:2.5rem auto;padding:0 1rem;box-sizing:border-box">
+<style>
+#lmg-2026-gallery .lmg-thumbnail { display:flex;flex-direction:column;gap:.35rem;align-items:stretch;min-width:0;cursor:pointer;color:inherit;font:inherit;text-align:center;background:transparent;border:2px solid transparent;border-radius:12px;padding:5px; }
+#lmg-2026-gallery .lmg-thumbnail[aria-pressed="true"] { border-color:currentColor; }
+#lmg-2026-gallery .lmg-thumbnail:focus-visible { outline:3px solid currentColor;outline-offset:2px; }
+#lmg-2026-gallery .lmg-thumbnail img { display:block;width:100%;height:auto;border-radius:8px; }
+#lmg-2026-gallery .lmg-thumbnail span { font-size:.85em;overflow-wrap:anywhere; }
+#lmg-2026-gallery .lmg-thumbnails { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem; }
+@media (max-width:600px) { #lmg-2026-gallery .lmg-thumbnails { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+</style>
 <h2 id="lmg-2026-title">Misty Isles: 15 new levels</h2>
 <p><strong>Available now on Android, iPhone and iPad.</strong></p>
-<figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/misty-isles.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/misty-isles.webp" alt="Little Minesweeper Guy: Level 69: the new mist mine" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Level 69: the new mist mine</figcaption></figure>
-<h2 style="margin-top:2rem">Explore the game</h2>
-<p>Select a screenshot to open it in full size. Game screenshots are in English.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1.25rem">
-<figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/underwater-level-04.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/underwater-level-04.webp" alt="Little Minesweeper Guy: Underwater level 4" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Underwater level 4</figcaption></figure><figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/ice-level-59.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/ice-level-59.webp" alt="Little Minesweeper Guy: Timed ice level 59" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Timed ice level 59</figcaption></figure><figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/shell-level-40.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/shell-level-40.webp" alt="Little Minesweeper Guy: Shell puzzle, level 40" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Shell puzzle, level 40</figcaption></figure><figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/pink-level-42.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/pink-level-42.webp" alt="Little Minesweeper Guy: Pink puzzle, level 42" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Pink puzzle, level 42</figcaption></figure><figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/underwater-map.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/underwater-map.webp" alt="Little Minesweeper Guy: Underwater world map" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Underwater world map</figcaption></figure><figure style="margin:0;min-width:0"><a href="images/little-minesweeper-2026/ice-map.webp" target="_blank" rel="noopener"><img src="images/little-minesweeper-2026/ice-map.webp" alt="Little Minesweeper Guy: Ice world map" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" width="1800" height="827"></a><figcaption style="margin-top:.5rem;font-size:.92em">Ice world map</figcaption></figure>
+<figure style="margin:0;min-width:0"><img data-lmg-main src="images/little-minesweeper-2026/misty-isles.webp" alt="Little Minesweeper Guy: Level 69: the new mist mine" width="1800" height="827" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"><figcaption data-lmg-caption aria-live="polite" style="margin-top:.5rem;font-size:.92em">Level 69: the new mist mine</figcaption></figure>
+<h2 style="margin-top:1.5rem">Explore the game</h2>
+<p>Select a thumbnail to display it above. Game screenshots are in English.</p>
+<div class="lmg-thumbnails">
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/misty-isles.webp" data-lmg-label="Level 69: the new mist mine" aria-pressed="true" aria-label="Level 69: the new mist mine"><img src="images/little-minesweeper-2026/misty-isles.webp" alt="Little Minesweeper Guy: Level 69: the new mist mine" width="1800" height="827" loading="lazy" decoding="async"><span>Level 69: the new mist mine</span></button>
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/underwater-level-04.webp" data-lmg-label="Underwater level 4" aria-pressed="false" aria-label="Underwater level 4"><img src="images/little-minesweeper-2026/underwater-level-04.webp" alt="Little Minesweeper Guy: Underwater level 4" width="1800" height="827" loading="lazy" decoding="async"><span>Underwater level 4</span></button>
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/ice-level-59.webp" data-lmg-label="Timed ice level 59" aria-pressed="false" aria-label="Timed ice level 59"><img src="images/little-minesweeper-2026/ice-level-59.webp" alt="Little Minesweeper Guy: Timed ice level 59" width="1800" height="827" loading="lazy" decoding="async"><span>Timed ice level 59</span></button>
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/shell-level-40.webp" data-lmg-label="Shell puzzle, level 40" aria-pressed="false" aria-label="Shell puzzle, level 40"><img src="images/little-minesweeper-2026/shell-level-40.webp" alt="Little Minesweeper Guy: Shell puzzle, level 40" width="1800" height="827" loading="lazy" decoding="async"><span>Shell puzzle, level 40</span></button>
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/pink-level-42.webp" data-lmg-label="Pink puzzle, level 42" aria-pressed="false" aria-label="Pink puzzle, level 42"><img src="images/little-minesweeper-2026/pink-level-42.webp" alt="Little Minesweeper Guy: Pink puzzle, level 42" width="1800" height="827" loading="lazy" decoding="async"><span>Pink puzzle, level 42</span></button>
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/underwater-map.webp" data-lmg-label="Underwater world map" aria-pressed="false" aria-label="Underwater world map"><img src="images/little-minesweeper-2026/underwater-map.webp" alt="Little Minesweeper Guy: Underwater world map" width="1800" height="827" loading="lazy" decoding="async"><span>Underwater world map</span></button>
+<button type="button" class="lmg-thumbnail" data-lmg-src="images/little-minesweeper-2026/ice-map.webp" data-lmg-label="Ice world map" aria-pressed="false" aria-label="Ice world map"><img src="images/little-minesweeper-2026/ice-map.webp" alt="Little Minesweeper Guy: Ice world map" width="1800" height="827" loading="lazy" decoding="async"><span>Ice world map</span></button>
 </div>
+<script>
+(function () {
+  const gallery = document.getElementById('lmg-2026-gallery');
+  if (!gallery) return;
+  const main = gallery.querySelector('[data-lmg-main]');
+  const caption = gallery.querySelector('[data-lmg-caption]');
+  const buttons = Array.from(gallery.querySelectorAll('button[data-lmg-src]'));
+  if (!main || !caption || !buttons.length) return;
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      main.src = button.dataset.lmgSrc;
+      main.alt = button.querySelector('img').alt;
+      caption.textContent = button.dataset.lmgLabel;
+      buttons.forEach(function (item) {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+    });
+  });
+})();
+</script>
 </section>
 <!-- lmg-2026-gallery:end -->
 <!-- STORE_STATS_START:mines -->
