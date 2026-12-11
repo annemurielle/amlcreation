@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "0xLEXpMqzxY",
+      "title": "10 Hours of Cozy Ambient Fan Noise for Quiet Nights | Blue Room Ambience",
+      "description": "Enjoy 10 hours of cozy ambient fan noise in a cozy blue kitchen illuminated by soft candlelight and moonlight. This real kitchen fan recording has been carefully edited and softened to create a smooth, steady and comforting background sound for peaceful nights and quiet moments. The continuous hum of the kitchen range hood creates a cozy indoor atmosphere, without music or talking. 🌙 10 hours of continuous kitchen extractor fan noise 🕯️ Cozy blue kitchen with soft candlelight",
+      "publishedAt": "2026-12-11T04:30:35Z",
+      "durationSeconds": 36001,
+      "durationLabel": "10 hr"
+    },
+    {
       "id": "yV0gDRQqRKk",
       "title": "10 Hours of Continuous Attic Rain for Nightly Rest",
       "description": "Enjoy 10 hours of relaxing rain sounds on a window in a cozy attic bedroom, surrounded by warm lantern light, soft blankets and a peaceful moonlit forest. The original rain sounds were recorded by SonoCalming and carefully edited to create a smooth, continuous listening experience. Listen to the gentle sound of raindrops against the glass while enjoying a charming watercolor-inspired bedroom. A warm and inviting atmosphere for peaceful nights, reading and quiet moments. 🌧️…",
@@ -23,14 +31,6 @@
       "publishedAt": "2026-12-07T02:00:39Z",
       "durationSeconds": 28801,
       "durationLabel": "8 hr"
-    },
-    {
-      "id": "6Ma9sND07Es",
-      "title": "Relaxing Water Sounds for Sleep | Cozy Capybara Onsen (10 Hours)",
-      "description": "Enjoy 10 hours of relaxing water sounds and discover a cozy animated world inspired by the calm and carefree nature of capybaras, designed for peaceful moments, day or night. 💙 Escape to a peaceful Japanese onsen under the moonlight, where adorable capybaras enjoy a warm outdoor bath surrounded by lush greenery, beautiful flowers, glowing lanterns and a gentle waterfall. 🌙 Peaceful Japanese onsen at night 💧 Gentle flowing water sounds and distant river sounds 🌿 Cozy…",
-      "publishedAt": "2026-12-05T02:00:34Z",
-      "durationSeconds": 36001,
-      "durationLabel": "10 hr"
     }
   ]
 }
