@@ -1,9 +1,17 @@
 {
   "videos": [
     {
+      "id": "zcNnq5DXTaE",
+      "title": "Need a Moment of Peace? Unwind with This Winter Chill Mix",
+      "description": "Enjoy over 2 hours of ambient chill music to unwind, relax and focus. This dreamy chill mix features relaxing ambient music, gentle electronic melodies and beautiful winter scenery. Discover an enchanted mirror revealing snowy forests, magical winter landscapes and wildlife. Outside the windows, soft snow falls while warm golden lights create a cozy winter ambience. This Winter Escape blends relaxing electronic music, atmospheric music and instrumental chill music into a…",
+      "publishedAt": "2027-01-01T12:00:15Z",
+      "durationSeconds": 7722,
+      "durationLabel": "2 hr 8 min"
+    },
+    {
       "id": "HwMkBVcZuAA",
-      "title": "Japanese Bedroom at Night 🌧️ Soft Rain & Gentle Ocean Waves for Deep Sleep | 10 Hours",
-      "description": "Drift off to sleep in a peaceful Japanese bedroom, surrounded by the soothing sounds of soft rain and gentle ocean waves. This cozy nighttime ambience creates a calm atmosphere for restful nights and quiet moments. Enjoy 10 hours of continuous natural sounds, with no music, no voices and no sudden changes. 🌧️ Soft and gentle rain sounds 🌊 Calming ocean waves 🏯 Cozy Japanese bedroom at night 🌙 10 hours of peaceful nighttime ambience 📖 Perfect for sleeping, reading, studying…",
+      "title": "10H Rain on Window and Ocean Waves for Sleeping (No Thunder, No Voice, No Music)",
+      "description": "Enjoy 10 hours of rain on the window and ocean waves for sleeping, with soft rain sounds and gentle ocean waves, no thunder, no voice and no music. Discover a peaceful Japanese bedroom overlooking the ocean under a moonlit sky. Warm lantern lights, soft rain and gentle waves create a cozy nighttime ambience for quiet moments and relaxation. This combination of rain sounds and ocean waves provides a peaceful natural background for your nighttime routine, reading, studying or…",
       "publishedAt": "2026-12-30T02:00:00Z",
       "durationSeconds": 36001,
       "durationLabel": "10 hr"
@@ -23,14 +31,6 @@
       "publishedAt": "2026-12-26T02:00:19Z",
       "durationSeconds": 36001,
       "durationLabel": "10 hr"
-    },
-    {
-      "id": "VU0QEMxLH_c",
-      "title": "Tibetan and Crystal Singing Bowls | Deep Relaxation | 8 Hours",
-      "description": "Welcome to a peaceful nighttime sanctuary filled with the gentle resonances of Tibetan and crystal singing bowls. Enjoy 8 hours of soothing singing bowl sounds, accompanied by a softly animated nighttime scene with warm lantern light, delicate cherry blossoms and beautiful singing bowls. 🪷 Deep and warm Tibetan singing bowl sounds ✨ Soft and delicate crystal bowl tones 🌸 Peaceful Japanese-inspired nighttime ambience 🕯️ Gentle lighting and subtle animation 🎧 No voice, no…",
-      "publishedAt": "2026-12-24T02:00:01Z",
-      "durationSeconds": 28801,
-      "durationLabel": "8 hr"
     }
   ]
 }
